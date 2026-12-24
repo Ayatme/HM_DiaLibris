@@ -84,7 +84,7 @@
 
 ## 📥 下载与安装
 
-- **GitHub Releases**：在本仓库 [Releases](https://github.com/Ayatme/HM_DiaLibris/releases) 页面下载安装包
+- **GitHub Releases**：在本仓库 [Releases](https://github.com/Ayatme/HM_DiaLibris/releases) 页面下载安装包(内测中，测试完毕后放出）
 - **华为应用市场**：即将上架
 - **系统要求**：HarmonyOS 5.0.4 及以上（手机版）
 
