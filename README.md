@@ -15,6 +15,8 @@
   </p>
 </div>
 
+![DiaLibris 鸿蒙版：把喜欢的网页长文，收进书架，离线读完](assets/banners/00-hero.jpg)
+
 ---
 
 ## 🌐 一个别的阅读器没有的功能：网页收藏 + 离线翻译
@@ -27,13 +29,9 @@
 
 > 内置 OPUS-MT 英译中（约 115MB）与中译英（约 121MB）模型；日 / 韩 / 西 / 法 → 中文可按需下载多语种语言包。超长章节自动按段落分段、逐段翻译，免费版一次可翻译一万汉字或5000英文单词。
 
-<table>
-  <tr>
-    <td align="center"><img src="screenshots/12-web-import.jpg" width="260" /><br/><sub>粘贴链接，自动解析书名与作者</sub></td>
-    <td align="center"><img src="screenshots/13-web-translate.jpg" width="260" /><br/><sub>HTML 网页书整页离线翻译成中文</sub></td>
-    <td align="center"><img src="screenshots/06-translate-bilingual.jpg" width="260" /><br/><sub>原文 / 译文 / 双语对照，三种视图</sub></td>
-  </tr>
-</table>
+![网页收藏：复制链接，粘贴成书](assets/banners/01-web-collect.jpg)
+
+![离线翻译：整章整本，离线译成中文](assets/banners/02-offline-translate.jpg)
 
 ---
 
@@ -52,6 +50,16 @@
 | 💎 **DiaLibris Pro** | ¥28 一次买断（非订阅）：一键全书翻译、批量章节翻译、自动预翻译、术语词典、双语高级排版、翻译任务管理、导出 EPUB 等；全部主题 ¥3 解锁，支持免费试用 5 分钟 |
 | 👤 **华为帐号登录** | 使用华为帐号（Account Kit）登录，识别账号、同步已购权益与恢复购买 |
 | 🔒 **本地优先** | 书籍文件、阅读进度、笔记与译文保存在本机；只有你主动点击登录、购买或导入网页时才会联网 |
+
+
+
+![沉浸阅读：三种翻页，像翻一本真书](assets/banners/03-reading.jpg)
+
+![主题与排版：每一本书，都合你的眼](assets/banners/04-themes.jpg)
+
+![划选批注：划一句，记一笔](assets/banners/05-notes.jpg)
+
+![本地优先与 DiaLibris Pro：书留在本机，权益随身带](assets/banners/06-pro.jpg)
 
 ---
 
@@ -80,30 +88,9 @@
 
 ---
 
-## 📸 界面一览
+## 📸 更多界面
 
-<table>
-  <tr>
-    <td align="center"><img src="screenshots/01-bookshelf.jpg" width="240" /><br/><sub>书架 · 预载 17 本公版书</sub></td>
-    <td align="center"><img src="screenshots/02-reader.jpg" width="240" /><br/><sub>沉浸阅读 · 中文排版</sub></td>
-    <td align="center"><img src="screenshots/03-reader-toolbar.jpg" width="240" /><br/><sub>阅读工具栏</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="screenshots/07-typography.jpg" width="240" /><br/><sub>排版：翻页 / 主题 / 字形 / 字号 / 行距 / 朗读</sub></td>
-    <td align="center"><img src="screenshots/04-offline-translate.jpg" width="240" /><br/><sub>离线翻译面板 · 英中对照</sub></td>
-    <td align="center"><img src="screenshots/05-translate-zh.jpg" width="240" /><br/><sub>整页译文</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="screenshots/08-annotation.jpg" width="240" /><br/><sub>划选：高亮 / 批注 / 勘误 / 复制</sub></td>
-    <td align="center"><img src="screenshots/09-notes.jpg" width="240" /><br/><sub>笔记中心</sub></td>
-    <td align="center"><img src="screenshots/10-export.jpg" width="240" /><br/><sub>笔记导出 Markdown / TXT / EPUB</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="screenshots/11-mine.jpg" width="240" /><br/><sub>我的 · 账号 / Pro / 翻页方式 / 主题外观</sub></td>
-    <td align="center"><img src="screenshots/14-themes.jpg" width="240" /><br/><sub>20 套主题 · 5 个典藏主题包</sub></td>
-    <td align="center"><img src="screenshots/15-theme-paywall.jpg" width="240" /><br/><sub>主题包：一次买断，支持免费试用 5 分钟</sub></td>
-  </tr>
-</table>
+全部 15 张原始界面截图（书架、阅读、排版、翻译、批注、主题、笔记、我的）见 [`screenshots/`](screenshots/) 目录。
 
 ---
 
